@@ -1,0 +1,31 @@
+﻿<Window x:Class="Manufacture_DE.View.Windows.AuthtorizationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Manufacture_DE.View.Windows"
+        mc:Ignorable="d"
+        Title="Окно авторизация" WindowStartupLocation="CenterScreen" Icon="C:\Users\Вован\source\repos\Manufacture_DE\Manufacture_DE\Resources\Images\favicon.png" 
+         ResizeMode="NoResize" >
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50" />
+            <RowDefinition Height="20" />
+            <RowDefinition Height="50" />
+            <RowDefinition Height="20" />
+            <RowDefinition Height="50" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="auto" />
+            <ColumnDefinition Width="20" />
+            <ColumnDefinition Width="300" />
+        </Grid.ColumnDefinitions>
+
+        <TextBlock Grid.Row="0" Grid.Column="0" Text="Логин"/>
+        <TextBox x:Name="LoginTb" Grid.Row="0" Grid.Column="2" />
+        <TextBlock Grid.Row="2" Grid.Column="0" Text="Пароль"/>
+        <PasswordBox x:Name="PassworPb" Grid.Row="2" Grid.Column="2" />
+        <Button x:Name="LoginBtn" Grid.Row="4" Grid.Column="2" Content="Войти" Click="LoginBtn_Click"/>
+        
+    </Grid>
+</Window>
